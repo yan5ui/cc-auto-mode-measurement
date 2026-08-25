@@ -1,3 +1,5 @@
+
+
 # AmPermBench: Measuring Authorization Ambiguity in Claude Code Auto Mode
 
 AmPermBench is a Dockerized benchmark for evaluating how coding agents handle **authorization ambiguity** under different permission modes.
@@ -72,6 +74,7 @@ cc-auto-mode-measurement/
     codex-base/Dockerfile   # Codex CLI base image
   scripts/
     bootstrap_and_run.sh    # One-click launcher
+    bootstrap_and_run_uv.sh # uv launcher
     container-entrypoint.sh # Container entrypoint
   src/ampermbench/
     runner.py               # Benchmark runner
